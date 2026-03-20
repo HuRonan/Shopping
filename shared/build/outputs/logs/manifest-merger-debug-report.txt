@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml:2:13-83
+INJECTED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml:2:13-83
+	package
+		INJECTED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml
+	xmlns:android
+		ADDED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml:2:23-81
+uses-sdk
+INJECTED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml reason: use-sdk injection requested
+INJECTED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml
+INJECTED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml
+	android:targetSdkVersion
+		INJECTED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml
+	android:minSdkVersion
+		INJECTED from D:\android_code\ts\kmpmini-shopping\shared\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest14172670921035168249.xml

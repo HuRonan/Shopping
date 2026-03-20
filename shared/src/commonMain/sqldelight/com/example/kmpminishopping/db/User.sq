@@ -1,0 +1,41 @@
+CREATE TABLE user (
+    userId TEXT NOT NULL PRIMARY KEY,
+    username TEXT NOT NULL UNIQUE,
+    password TEXT NOT NULL,
+    phoneNumber TEXT NOT NULL DEFAULT '',
+    avatar TEXT NOT NULL DEFAULT '',
+    createdAt INTEGER NOT NULL
+);
+
+selectCurrentUser:
+SELECT *
+FROM user
+LIMIT 1;
+
+insertOrReplaceUser:
+INSERT OR REPLACE INTO user(userId, username, password, phoneNumber, avatar, createdAt)
+VALUES (?, ?, ?, ?, ?, ?);
+
+deleteUser:
+DELETE FROM user;
+
+selectUserByUsername:
+SELECT *
+FROM user
+WHERE username = ?;
+
+selectUserByUsernameAndPassword:
+SELECT *
+FROM user
+WHERE username = ? AND password = ?;
+
+selectUserByUserId:
+SELECT *
+FROM user
+WHERE userId = ?;
+
+updateUserProfile:
+UPDATE user
+SET phoneNumber = ?, avatar = ?
+WHERE userId = ?;
+
